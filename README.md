@@ -95,6 +95,7 @@ Soy **Hache**. Hago apps para Android y las mejoro con lo que me decís, y estoy
 <div align="center">
 
 [![Instagram](https://img.shields.io/badge/@hache.apps-FF2D3D?style=for-the-badge&labelColor=0A0909&logo=instagram&logoColor=white)](https://www.instagram.com/hache.apps/)
+[![Email](https://img.shields.io/badge/hola.mapph@gmail.com-FF2D3D?style=for-the-badge&labelColor=0A0909&logo=gmail&logoColor=white)](mailto:hola.mapph@gmail.com)
 
 </div>
 
